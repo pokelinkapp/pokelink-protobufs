@@ -1,7 +1,7 @@
 syntax = "proto3";
-package Pokelink.Core.Proto.v0_7_1;
+package Pokelink.Core.Proto.v1_0;
 
-option csharp_namespace = "Pokelink.Core.Proto.v0_7_1";
+option csharp_namespace = "Pokelink.Core.Proto.v1_0";
 
 
 // Only one of these fields will be used. We check in the order shown below
@@ -35,8 +35,9 @@ message Sprites {
   string party = 1;
   string normal = 2;
   string shiny = 3;
-  optional string female = 4;
-  optional string femaleShiny = 5;
+  optional string femaleParty = 4;
+  optional string female = 5;
+  optional string femaleShiny = 6;
 }
 
 message Species {
